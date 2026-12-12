@@ -1,0 +1,147 @@
+# Kodi Media Center language file
+# Addon Name: KodiBar Service
+# Addon id: service.kodibar
+msgid ""
+msgstr ""
+"Project-Id-Version: service.kodibar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs_CZ\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgctxt "#30001"
+msgid "Server"
+msgstr "Server"
+
+msgctxt "#30002"
+msgid "Network settings"
+msgstr "Síťové nastavení"
+
+msgctxt "#30003"
+msgid "Server port"
+msgstr "Port serveru"
+
+msgctxt "#30004"
+msgid "Edit slot layout (kodibar.xml)"
+msgstr "Upravit rozložení slotů (kodibar.xml)"
+
+msgctxt "#30005"
+msgid "Reset to default settings (kodibar.xml)"
+msgstr "Obnovit výchozí nastavení (kodibar.xml)"
+
+msgctxt "#30010"
+msgid "Navigation in menu (navigation)"
+msgstr "Pohyb v menu (navigation)"
+
+msgctxt "#30011"
+msgid "Music and radio (music)"
+msgstr "Hudba a rádia (music)"
+
+msgctxt "#30012"
+msgid "Movies and TV shows (video)"
+msgstr "Filmy a seriály (video)"
+
+msgctxt "#30013"
+msgid "Live TV / IPTV (livetv)"
+msgstr "Živé vysílání / IPTV (livetv)"
+
+msgctxt "#30014"
+msgid "Idle in menu (none)"
+msgstr "Nečinnost v menu (none)"
+
+msgctxt "#30015"
+msgid "Select mode to edit"
+msgstr "Vyberte režim k úpravě"
+
+msgctxt "#30016"
+msgid "Slots – %s"
+msgstr "Sloty – %s"
+
+msgctxt "#30017"
+msgid "Edit slot '%s'"
+msgstr "Úprava slotu '%s'"
+
+msgctxt "#30018"
+msgid "Saved"
+msgstr "Uloženo"
+
+msgctxt "#30019"
+msgid "Slot '%s' updated."
+msgstr "Slot '%s' aktualizován."
+
+msgctxt "#30020"
+msgid "Reset to default settings"
+msgstr "Obnovit výchozí nastavení"
+
+msgctxt "#30021"
+msgid "Do you really want to overwrite kodibar.xml with the default template? All your changes will be lost."
+msgstr "Opravdu chcete přepsat soubor kodibar.xml výchozí šablonou? Všechny vaše úpravy budou ztraceny."
+
+msgctxt "#30022"
+msgid "Done"
+msgstr "Hotovo"
+
+msgctxt "#30023"
+msgid "Default kodibar.xml file has been restored."
+msgstr "Výchozí soubor kodibar.xml byl obnoven."
+
+msgctxt "#30024"
+msgid "Error"
+msgstr "Chyba"
+
+msgctxt "#30025"
+msgid "File not found:\n%s"
+msgstr "Soubor nebyl nalezen:\n%s"
+
+msgctxt "#30026"
+msgid "XML Error"
+msgstr "Chyba XML"
+
+msgctxt "#30027"
+msgid "File is corrupted:\n%s"
+msgstr "Soubor je poškozený:\n%s"
+
+msgctxt "#30028"
+msgid "Failed to restore file:\n%s"
+msgstr "Nepodařilo se obnovit soubor:\n%s"
+
+msgctxt "#33001"
+msgid "[KodiBar] Configuration loaded from {}"
+msgstr "[KodiBar] Konfigurace načtena z {}"
+
+msgctxt "#33002"
+msgid "[KodiBar] Error reading XML: {}"
+msgstr "[KodiBar] Chyba čtení XML: {}"
+
+msgctxt "#33003"
+msgid "[KodiBar] Server listening on port {}"
+msgstr "[KodiBar] Server naslouchá na portu {}"
+
+msgctxt "#33004"
+msgid "[KodiBar] Failed to start server on port {}: {}"
+msgstr "[KodiBar] Nepodařilo se spustit server na portu {}: {}"
+
+msgctxt "#33005"
+msgid "[KodiBar] Client \"{0}\" connected ({1}, art: {2} px)"
+msgstr "[KodiBar] Připojen klient \"{0}\" ({1}, obrázek: {2} px)"
+
+msgctxt "#33006"
+msgid "[KodiBar] \"accept_loop\" error: {}"
+msgstr "[KodiBar] Chyba \"accept_loop\": {}"
+
+msgctxt "#33007"
+msgid "[KodiBar] Empty image data: {}"
+msgstr "[KodiBar] Prázdná data obrázku: {}"
+
+msgctxt "#33008"
+msgid "[KodiBar] Error processing image: {}"
+msgstr "[KodiBar] Chyba zpracování obrázku: {}"
+
+msgctxt "#33009"
+msgid "[KodiBar] Client \"{}\" disconnected"
+msgstr "[KodiBar] Klient \"{}\" odpojen"
+
+msgctxt "#33010"
+msgid "[KodiBar] Server shut down"
+msgstr "[KodiBar] Server ukončen"

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kodibar>
+    <!-- Pohyb v menu Kodi (když se nic nepřehrává) -->
+    <mode id="navigation">
+        <slot id="title">$INFO[System.CurrentControl]</slot>
+        <slot id="subtitle">$INFO[System.CurrentWindow]</slot>
+        <slot id="extra1">$INFO[Container.FolderName]</slot>
+        <slot id="extra2">$INFO[System.Time(hh:mm)]</slot>
+    </mode>  <!-- Přehrávání hudby a internetových rádií -->
+    <!-- Přehrávání hudby a internetových rádií -->
+    <mode id="music">
+        <slot id="title">$INFO[MusicPlayer.Title]</slot>
+        <slot id="subtitle">$INFO[MusicPlayer.Artist]</slot>
+        <slot id="extra1">$INFO[MusicPlayer.Album]</slot>
+        <slot id="extra2">$INFO[MusicPlayer.Codec] • $INFO[MusicPlayer.BitRate] kbps</slot>
+    </mode>
+
+    <!-- Přehrávání filmů a seriálů -->
+    <mode id="video">
+        <slot id="title">$INFO[VideoPlayer.Title]</slot>
+        <slot id="subtitle">$INFO[VideoPlayer.TVShowTitle]</slot>
+        <slot id="extra1">$INFO[VideoPlayer.VideoCodec] / $INFO[VideoPlayer.AudioCodec]</slot>
+        <slot id="extra2">$INFO[VideoPlayer.Year] • $INFO[VideoPlayer.Genre]</slot>
+    </mode>
+
+    <!-- Živé televizní vysílání (IPTV / PVR) -->
+    <mode id="livetv">
+        <slot id="title">$INFO[VideoPlayer.ChannelName]</slot>
+        <slot id="subtitle">$INFO[VideoPlayer.Title]</slot>
+        <slot id="extra1">Další: $INFO[VideoPlayer.NextTitle]</slot>
+        <slot id="extra2">$INFO[VideoPlayer.VideoResolution]p • $INFO[VideoPlayer.AudioCodec]</slot>
+    </mode>
+
+    <!-- Kodi v menu (nic se nepřehrává) -->
+    <mode id="none">
+        <slot id="title">Kodi Media Center</slot>
+        <slot id="subtitle">$INFO[System.Date(DDD)], $INFO[System.Date(d. MMM yyyy)]</slot>
+        <slot id="extra1">$INFO[System.Time(hh:mm:ss)]</slot>
+        <slot id="extra2">CPU: $INFO[System.CPUTemperature] • Volné RAM: $INFO[System.FreeMemory]</slot>
+    </mode>
+</kodibar>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+    <section id="service.kodibar">
+        <category id="connection" label="30001">
+            <group id="1" label="30002">
+                <setting id="port" type="integer" label="30003">
+                    <level>0</level>
+                    <default>8888</default>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="edit_kodibar_xml" type="action" label="30004">
+                    <level>0</level>
+                    <control type="button" format="action">
+                        <data>RunScript(service.kodibar, edit_xml)</data>
+                    </control>
+                </setting>
+                <setting id="reset_kodibar_xml" type="action" label="30005">
+                    <level>0</level>
+                    <control type="button" format="action">
+                        <data>RunScript(service.kodibar, reset_xml)</data>
+                    </control>
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>
+

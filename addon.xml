@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.kodibar" name="KodiBar Service" version="0.1.0" provider-name="listener">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.pil" version="1.1.7"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">KodiBar</summary>
+        <summary lang="cs_CZ">KodiBar</summary>
+        <description lang="cs_CZ">
+[B]Služba pro zobrazení informací o přehrávání a stavu Kodi na displeji ESP32-KodiBar[/B]
+
+Rozložení a obsah zobrazovaných informací pro jednotlivé režimy (menu, hudba, filmy, živé vysílání) definuje konfigurační soubor KodiBar.xml. Můžete jej upravit dvěma způsoby:
+
+1. Vestavěným editorem přímo v Kodi: V nastavení tohoto doplňku zvolte tlačítko „Upravit rozložení slotů (KodiBar.xml)“.
+2. Ruční úpravou souboru: Soubor KodiBar.xml najdete ve složce s uživatelskými daty Kodi (userdata/addon_data/service.kodibar/).
+
+Změny v souboru se projeví automaticky za běhu bez nutnosti restartu.
+        </description>
+        <description lang="en_GB">
+[B]Service for displaying Kodi playback information and status on the ESP32-KodiBar display[/B]
+
+The layout and content of the displayed information for individual modes (menu, music, movies, live TV) are defined by the KodiBar.xml configuration file. You can edit it in two ways:
+
+1. Using the built-in editor directly in Kodi: In this add-on's settings, select the "Edit slot layout (KodiBar.xml)" button.
+2. Manually editing the file: You can find the KodiBar.xml file in your Kodi user data folder (userdata/addon_data/service.kodibar/).
+
+Changes to the file take effect automatically on the fly without needing a restart.
+        </description>
+        <platform>all</platform>
+    <news>
+v0.1.0 (12.12.2026)
+- first public version
+    </news>
+        <license>MIT</license>
+        <assets>
+            <icon>resources/icon.png</icon>
+        </assets>    
+    </extension>
+</addon>
